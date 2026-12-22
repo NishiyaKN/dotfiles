@@ -53,3 +53,7 @@
 #    # Blue light filter
 ##fi
 #$HOME/re/git/dotfiles/scripts/pull.sh
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/yori/.local/bin:$PATH"
