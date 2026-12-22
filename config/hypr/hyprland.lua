@@ -342,8 +342,8 @@ hl.config({
     misc = {
         disable_hyprland_logo = true,
         disable_splash_rendering = true,
-        mouse_move_enables_dpms = true,
-        key_press_enables_dpms = true,
+        mouse_move_enables_dpms = false,
+        key_press_enables_dpms = true, -- set to false too if your BT keyboard still wakes it
         enable_swallow = true,
         swallow_regex = "^(kitty)$",
         focus_on_activate = false,
